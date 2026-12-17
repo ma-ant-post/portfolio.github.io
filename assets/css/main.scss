@@ -1,9 +1,47 @@
-
 ---
 # Only the main Sass file needs front matter
 ---
 
 @charset "utf-8";
 
+// ==========================================
+// Minimal Mistakes Theme
+// ==========================================
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
+
+// ==========================================
+// About Page - Circular Profile Picture
+// ==========================================
+
+.about-profile-photo {
+  display: block;
+  float: left;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  margin: 0 24px 16px 0;
+}
+
+// ==========================================
+// About Page - Skills Section
+// ==========================================
+
+#my-skills {
+  clear: both;
+}
+
+// ==========================================
+// Responsive Design
+// ==========================================
+
+@media (max-width: 480px) {
+  .about-profile-photo {
+    width: 130px;
+    height: 130px;
+    margin: 0 16px 12px 0;
+  }
+}
