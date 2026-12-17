@@ -18,7 +18,7 @@ permalink: /projects/
 
 Shortly after moving from Sweden to the United States, I wanted to build a computer that could support several of my interests. I enjoy playing modern AAA games and virtual reality titles, but I also needed a reliable workstation for schoolwork and 3D modeling projects that I could eventually 3D print.
 
-I had previously built two computers using traditional ATX cases, so I was already familiar with selecting components and assembling desktop systems. This time, however, I wanted to challenge myself by building something smaller. Rather than choosing another full-sized tower, I decided to explore the possibilities and limitations of building a compact Mini-ITX computer.
+I had previously built two computers using traditional ATX cases, so I was already familiar with selecting components and assembling desktop systems. I also brought my Gigabyte GeForce RTX 2070 graphics card with me from Sweden, which I wanted to reuse in my new computer. This time, however, I wanted to challenge myself by building something smaller. Rather than choosing another full-sized tower, I decided to explore the possibilities and limitations of building a compact Mini-ITX computer.
 
 My goal was to create a powerful and versatile system while gaining experience working within the space and cooling limitations of a smaller chassis.
 
@@ -39,7 +39,7 @@ I chose the **Phanteks Evolv Shift XT in black** because I wanted to try somethi
 
 Unlike a traditional ATX tower, where there is generally more room to work, a Mini-ITX chassis requires additional planning. I needed to consider not only whether the components were compatible but also how they would physically fit together inside a much smaller enclosure.
 
-I selected a Mini-ITX motherboard, an SFX power supply, and a liquid cooling system to support the compact design.
+I selected a Mini-ITX motherboard, an SFX power supply, and a liquid cooling system to support the compact design. I also incorporated my existing Gigabyte GeForce RTX 2070 graphics card, which I had brought from Sweden. Reusing the graphics card allowed me to keep a component I already owned while focusing on selecting the remaining hardware for my new system. Its physical dimensions were another consideration when planning the layout inside the smaller chassis.
 
 <div class="pc-build-clear"></div>
 
@@ -48,6 +48,7 @@ I selected a Mini-ITX motherboard, an SFX power supply, and a liquid cooling sys
 | Component | Selection |
 |:---|:---|
 | CPU | Intel Core i5-12600K, 10-Core |
+| GPU | Gigabyte GeForce RTX 2070 (Brought from Sweden) |
 | CPU Cooler | MSI MAG CORELIQUID P240 |
 | Motherboard | ASUS ROG STRIX B660-I GAMING WIFI |
 | Memory | Corsair Vengeance 32 GB DDR5-5200 |
