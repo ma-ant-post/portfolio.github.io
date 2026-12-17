@@ -3,10 +3,9 @@ layout: single
 title: Graphics Card Thermal Paste and Pad Replacement
 permalink: /projects/gpu-thermal-maintenance/
 ---
+[← Back to My Projects]({{ '/projects/' | relative_url }})
 
 [Background](#background) | [Approach](#approach) | [Results](#results) | [Next Steps](#next-steps)
-
-[← Back to My Projects]({{ '/projects/' | relative_url }})
 
 **Project Type:** Personal Hardware Maintenance Project
 
