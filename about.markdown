@@ -6,6 +6,7 @@ permalink: /about/
 
 [About Me](#hi-i-am-filip-antonson) | [My Skills](#my-skills) | [Technical Skills](#technical-skills) | [Soft Skills](#soft-skills)
 
+---
 
 ## Hi! I am Filip Antonson.
 My name is Filip, although you might also see Mats listed in some of my academic work. I am originally from Sweden and moved to the United States to continue my career in healthcare IT. My journey in the industry began shortly after high school, when I joined a medical IT company as an intern. What started as an opportunity to learn and explore the industry eventually grew into a career that has taken me across the Atlantic and into a leadership role.
