@@ -1,3 +1,4 @@
+
 ---
 layout: single
 title: My Projects
@@ -9,44 +10,26 @@ classes: wide
 
 ## Featured Projects
 
-This page brings together projects from my personal interests, professional development, and studies in Computer Information Systems. Select a project to read more about the background, approach, results, and lessons learned.
+Here are some of the projects I have worked on, ranging from building and maintaining computers to exploring new technologies. Each project shares what I wanted to accomplish, how I approached it, and what I learned along the way.
+
+<div class="project-card-list" markdown="0">
 
 <a class="project-preview" href="{{ '/projects/custom-pc-build/' | relative_url }}">
-  <img src="{{ '/assets/images/projects/Evolv_Shift.jpg' | relative_url }}"
-       alt="Phanteks Evolv Shift XT Mini-ITX computer chassis"
-       loading="lazy">
-
-  <span class="project-preview__body">
-    <span class="project-preview__title">
-      Custom Mini-ITX PC Build
-    </span>
-
-    <span class="project-preview__summary">
-      Planning and building a compact computer for gaming, virtual reality, 3D modeling, and schoolwork.
-    </span>
-
-    <span class="project-preview__link">
-      View Project &rarr;
-    </span>
-  </span>
+<img src="{{ '/assets/images/projects/Evolv_Shift.jpg' | relative_url }}" alt="Phanteks Evolv Shift XT Mini-ITX computer chassis" loading="lazy">
+<span class="project-preview__body">
+<span class="project-preview__title">Custom Mini-ITX PC Build</span>
+<span class="project-preview__summary">Building a compact computer for gaming, VR, 3D modeling, and schoolwork. I wanted to challenge myself with a smaller case after previously building two traditional ATX systems.</span>
+<span class="project-preview__link">View Project &rarr;</span>
+</span>
 </a>
 
 <a class="project-preview" href="{{ '/projects/gpu-thermal-maintenance/' | relative_url }}">
-  <img src="{{ '/assets/images/projects/GPU_Thermal_Maintenance.jpg' | relative_url }}"
-       alt="Disassembled graphics card during thermal paste and thermal pad replacement"
-       loading="lazy">
-
-  <span class="project-preview__body">
-    <span class="project-preview__title">
-      Graphics Card Thermal Paste and Pad Replacement
-    </span>
-
-    <span class="project-preview__summary">
-      A hardware maintenance project where I replaced the GPU thermal paste and pads and reduced load temperatures from 85°C to 69°C.
-    </span>
-
-    <span class="project-preview__link">
-      View Project &rarr;
-    </span>
-  </span>
+<img src="{{ '/assets/images/projects/GPU_Thermal_Maintenance.jpg' | relative_url }}" alt="Gigabyte graphics card disassembled for thermal paste and pad replacement" loading="lazy">
+<span class="project-preview__body">
+<span class="project-preview__title">GPU Thermal Paste and Pad Replacement</span>
+<span class="project-preview__summary">Replacing the thermal paste and pads on my graphics card and comparing temperatures before and after. Under similar loads, temperatures dropped from 85°C to 69°C.</span>
+<span class="project-preview__link">View Project &rarr;</span>
+</span>
 </a>
+
+</div>
