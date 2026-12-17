@@ -60,7 +60,7 @@ During assembly, the smaller chassis required more attention to the order of ins
 ## Results
 
 <figure class="project-figure project-figure--float">
-  <img src="{{ '/assets/images/projects/Computerbuild.webp' | relative_url }}"
+  <img src="{{ '/assets/images/projects/Computerbuild.jpg' | relative_url }}"
        alt="My compact PC with the case open during hardware assembly"
        loading="lazy">
   <figcaption>The computer during assembly.</figcaption>
