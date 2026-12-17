@@ -64,8 +64,6 @@
 // Homepage - Navigation Banner Container
 // ==========================================
 
-// Display three cards horizontally
-
 nav.portfolio-links,
 .page__content nav.portfolio-links {
   display: grid;
@@ -85,8 +83,6 @@ nav.portfolio-links,
 // ==========================================
 // Homepage - Navigation Cards
 // ==========================================
-
-// Entire card is clickable
 
 a.portfolio-links__item,
 .page__content a.portfolio-links__item {
@@ -123,8 +119,6 @@ a.portfolio-links__item,
 // ==========================================
 // Homepage - Banner Images
 // ==========================================
-
-// Keep all three images the same size
 
 .portfolio-links img.portfolio-links__image,
 .page__content .portfolio-links img.portfolio-links__image {
@@ -296,12 +290,251 @@ a.portfolio-contact__button--secondary:hover,
 
 
 // ==========================================
+// My Projects - Landing Page Cards
+// ==========================================
+
+// Entire project preview is clickable
+
+.page__content a.project-preview {
+  display: flex;
+  align-items: center;
+
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 850px;
+
+  margin: 1.5rem 0 2.5rem;
+  padding: 1rem;
+
+  border: 1px solid #dce6eb;
+  border-radius: 12px;
+
+  background: #ffffff;
+  color: #294154;
+
+  text-decoration: none;
+
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+// Project card image
+
+.page__content .project-preview img {
+  display: block;
+  flex-shrink: 0;
+
+  width: 175px;
+  height: 145px;
+  max-width: 100%;
+
+  object-fit: contain;
+  object-position: center;
+
+  background: #f5f8fa;
+  border-radius: 8px;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+// Project card content
+
+.project-preview__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  min-width: 0;
+  gap: 0.5rem;
+}
+
+.project-preview__title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  color: #294154;
+}
+
+.project-preview__summary {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #566a76;
+}
+
+.project-preview__link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #327a91;
+}
+
+
+// Project card hover and focus
+
+.page__content a.project-preview:hover {
+  text-decoration: none;
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.page__content a.project-preview:hover .project-preview__title {
+  color: #17627b;
+}
+
+.page__content a.project-preview:focus-visible {
+  outline: 3px solid #327a91;
+  outline-offset: 3px;
+}
+
+
+// ==========================================
+// Individual Project - Images and Figures
+// ==========================================
+
+// Standard figure styling
+
+.project-figure {
+  display: block;
+
+  margin: 1.5rem auto;
+  max-width: 760px;
+
+  text-align: center;
+}
+
+.page__content .project-figure img {
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+
+  margin: 0 auto;
+  padding: 0;
+
+  border-radius: 10px;
+}
+
+
+// ==========================================
+// Individual Project - Floating Photos
+// ==========================================
+
+// Used for the chassis and assembly photos
+
+.project-figure--float {
+  float: right;
+
+  width: 37%;
+  max-width: 240px;
+
+  margin: 0.25rem 0 1.25rem 1.5rem;
+}
+
+
+// ==========================================
+// Individual Project - Wide Images
+// ==========================================
+
+// Used for the PCPartPicker screenshot
+
+.project-figure--wide {
+  width: 100%;
+  max-width: 760px;
+
+  clear: both;
+  margin: 1.5rem auto 2rem;
+}
+
+.page__content .project-figure--wide img {
+  width: 100%;
+  height: auto;
+
+  border: 1px solid #dce6eb;
+}
+
+
+// ==========================================
+// Individual Project - Image Captions
+// ==========================================
+
+.project-figure figcaption {
+  display: block;
+
+  margin-top: 0.5rem;
+
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.5;
+
+  color: #687783;
+  text-align: center;
+}
+
+
+// ==========================================
+// Individual Project - Clear Text Wrapping
+// ==========================================
+
+.project-clear,
+.pc-build-clear {
+  display: block;
+  clear: both;
+}
+
+
+// ==========================================
+// Legacy PC Build - Chassis Photograph
+// ==========================================
+
+// Preserved for compatibility with earlier markup
+
+.pc-build-case {
+  float: right;
+
+  width: 40%;
+  max-width: 280px;
+
+  margin: 0.25rem 0 1.25rem 1.5rem;
+}
+
+.pc-build-case img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  object-fit: contain;
+
+  margin: 0;
+  border-radius: 10px;
+}
+
+.pc-build-case figcaption {
+  margin-top: 0.5rem;
+
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.5;
+
+  color: #687783;
+  text-align: center;
+}
+
+
+// ==========================================
 // Responsive Design - Smaller Screens
 // ==========================================
 
-// Keep three columns until mobile width
-
 @media (max-width: 600px) {
+
+  // Homepage navigation
 
   nav.portfolio-links,
   .page__content nav.portfolio-links {
@@ -320,12 +553,58 @@ a.portfolio-contact__button--secondary:hover,
     max-height: 160px;
   }
 
+  // Homepage introduction
+
   .portfolio-intro-text {
     font-size: 1.05rem;
   }
 
+  // Contact section
+
   .portfolio-contact {
     padding: 2rem 1rem;
+  }
+
+  // Project landing page cards
+
+  .page__content a.project-preview {
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .page__content .project-preview img {
+    width: 100%;
+    height: 180px;
+  }
+
+  // Individual project images
+
+  .project-figure--float {
+    float: none;
+
+    width: 100%;
+    max-width: 290px;
+
+    margin: 1.25rem auto;
+  }
+
+  .project-figure--wide {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  // Earlier PC build image styling
+
+  .pc-build-case {
+    float: none;
+
+    width: 100%;
+    max-width: 300px;
+
+    margin: 1rem auto 1.5rem;
   }
 }
 
@@ -352,61 +631,13 @@ a.portfolio-contact__button--secondary:hover,
 @media (prefers-reduced-motion: reduce) {
 
   a.portfolio-links__item,
-  a.portfolio-contact__button {
+  a.portfolio-contact__button,
+  a.project-preview {
     transition: none;
   }
 
-  a.portfolio-links__item:hover {
+  a.portfolio-links__item:hover,
+  a.project-preview:hover {
     transform: none;
   }
-}
-
-
-// ==========================================
-// My Projects - Mini-ITX Chassis Photograph
-// ==========================================
-
-.pc-build-case {
-  float: right;
-  width: 40%;
-  max-width: 280px;
-  margin: 0.25rem 0 1.25rem 1.5rem;
-}
-
-.pc-build-case img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  margin: 0;
-  border-radius: 10px;
-}
-
-.pc-build-case figcaption {
-  margin-top: 0.5rem;
-  font-size: 0.75rem;
-  font-style: italic;
-  line-height: 1.5;
-  color: #687783;
-  text-align: center;
-}
-
-// Mobile layout
-
-@media (max-width: 600px) {
-  .pc-build-case {
-    float: none;
-    width: 100%;
-    max-width: 300px;
-    margin: 1rem auto 1.5rem;
-  }
-}
-
-/* ==========================================
-   My Projects - Clear Image Wrapping
-   ========================================== */
-
-.pc-build-clear {
-  clear: both;
-  display: block;
 }
