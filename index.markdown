@@ -5,12 +5,8 @@ permalink: /
 classes: wide
 ---
 
-<p class="portfolio-intro-label">
-  HEALTHCARE IT · LEADERSHIP · TECHNICAL EDUCATION
-</p>
-
 <p class="portfolio-intro-text">
-  Hi, I am Filip! Welcome to my portfolio, where I share
+  Welcome to my portfolio, where I share
   my professional journey, academic accomplishments, and
   experiences working with technology and developing others.
 </p>
