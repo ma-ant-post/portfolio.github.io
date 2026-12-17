@@ -1,6 +1,6 @@
-{% for skill in site.data.skills.technical %}
-- **{{ skill.name }}** | **Level:** {{ skill.level }}
+{% assign skills = site.data.skills.technical | sort: "name" %}
 
-  {{ skill.details }}
-
+| Skill | Level | Details |
+| :--- | :--- | :--- |
+{% for skill in skills %}| {{ skill.name }} | {{ skill.level }} | {{ skill.details }} |
 {% endfor %}
