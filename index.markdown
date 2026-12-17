@@ -3,5 +3,9 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: home
-[Learn More About Me]({{ '/about/' | relative_url }})
+title: Welcome
 ---
+
+
+[Learn More About Me]({{ '/about/' | relative_url }})
+
