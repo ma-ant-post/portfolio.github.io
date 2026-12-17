@@ -3,10 +3,9 @@ layout: single
 title: Custom Mini-ITX PC Build
 permalink: /projects/custom-pc-build/
 ---
+[← Back to My Projects]({{ '/projects/' | relative_url }})
 
 [Background](#background) | [Approach](#approach) | [Results](#results) | [Next Steps](#next-steps)
-
-[← Back to My Projects]({{ '/projects/' | relative_url }})
 
 **Project Type:** Personal Hardware Project
 
