@@ -1,7 +1,15 @@
 
+# Main Navigation
+
 main:
   - title: "Home"
     url: "/"
 
   - title: "About Me"
     url: "/about/"
+
+  - title: "My Projects"
+    url: "/projects/"
+
+  - title: "My Writing"
+    url: "/writing/"
