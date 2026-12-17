@@ -1,0 +1,13 @@
+
+links:
+  - title: "About Me"
+    image: "/assets/images/AboutMe.jpg"
+    url: "/about/"
+
+  - title: "My Projects"
+    image: "/assets/images/Projects.jpg"
+    url: "/projects/"
+
+  - title: "My Writing"
+    image: "/assets/images/Writing.jpg"
+    url: "/writing/"

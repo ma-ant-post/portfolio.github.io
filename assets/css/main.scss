@@ -11,8 +11,9 @@
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
+
 // ==========================================
-// About Page - Circular Profile Picture
+// About Page - Profile Picture
 // ==========================================
 
 .about-profile-photo {
@@ -26,22 +27,227 @@
   margin: 0 24px 16px 0;
 }
 
-// ==========================================
-// About Page - Skills Section
-// ==========================================
-
 #my-skills {
   clear: both;
 }
 
+
+// ==========================================
+// Homepage - Introduction
+// ==========================================
+
+.portfolio-intro-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #327a91;
+  margin-bottom: 0.75rem;
+}
+
+.portfolio-intro-text {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  max-width: 850px;
+  margin-bottom: 2.5rem;
+}
+
+
+// ==========================================
+// Homepage - Image Navigation
+// ==========================================
+
+.portfolio-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0 3rem;
+}
+
+.portfolio-links__item {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+
+  min-width: 0;
+  overflow: hidden;
+
+  background: #ffffff;
+  border: 1px solid #dce6eb;
+  border-radius: 12px;
+
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.page__content .portfolio-links__item,
+.page__content .portfolio-links__item:hover {
+  text-decoration: none;
+}
+
+
+// Homepage - Banner Images
+
+.portfolio-links__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+
+  margin: 0;
+  border-radius: 0;
+  background: #042854;
+}
+
+
+// Homepage - Banner Titles
+
+.portfolio-links__title {
+  display: block;
+  width: 100%;
+  padding: 1rem 0.5rem;
+
+  background: #ffffff;
+  color: #294154;
+
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+
+// Homepage - Hover Effects
+
+.portfolio-links__item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.portfolio-links__item:hover .portfolio-links__title {
+  color: #17627b;
+}
+
+.portfolio-links__item:focus-visible {
+  outline: 3px solid #327a91;
+  outline-offset: 3px;
+}
+
+
+// ==========================================
+// Homepage - Let Us Connect
+// ==========================================
+
+.portfolio-contact {
+  margin: 3rem 0 2rem;
+  padding: 3rem 2rem;
+
+  background: #f1f6f8;
+  border: 1px solid #e2eaee;
+  border-radius: 14px;
+
+  text-align: center;
+}
+
+.portfolio-contact h2 {
+  margin-top: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.portfolio-contact p {
+  max-width: 650px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.8;
+}
+
+
+// Contact Buttons
+
+.portfolio-contact__actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.portfolio-contact__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: background 0.2s ease;
+}
+
+.page__content .portfolio-contact__button,
+.page__content .portfolio-contact__button:hover {
+  text-decoration: none;
+}
+
+.portfolio-contact__button--primary {
+  background: #235c73;
+  color: #ffffff;
+}
+
+.portfolio-contact__button--primary:hover {
+  background: #16465a;
+  color: #ffffff;
+}
+
+.portfolio-contact__button--secondary {
+  background: #ffffff;
+  color: #235c73;
+  border: 1px solid #aac4ce;
+}
+
+.portfolio-contact__button--secondary:hover {
+  background: #e4f0f4;
+  color: #16465a;
+}
+
+
 // ==========================================
 // Responsive Design
 // ==========================================
+
+@media (max-width: 700px) {
+  .portfolio-links {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .portfolio-intro-text {
+    font-size: 1.05rem;
+  }
+
+  .portfolio-contact {
+    padding: 2rem 1rem;
+  }
+}
 
 @media (max-width: 480px) {
   .about-profile-photo {
     width: 130px;
     height: 130px;
     margin: 0 16px 12px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-links__item,
+  .portfolio-contact__button {
+    transition: none;
   }
 }
