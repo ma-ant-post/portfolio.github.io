@@ -1,0 +1,67 @@
+
+# ==========================================
+# Technical Skills
+# ==========================================
+
+technical:
+  - name: "Technical Support"
+    level: "Advanced"
+    details: "Troubleshooting software issues, supporting healthcare IT systems, and helping engineers and customers resolve technical problems."
+
+  - name: "Technical Documentation"
+    level: "Advanced"
+    details: "Creating technical guides, troubleshooting procedures, and operational runbooks to improve knowledge sharing."
+
+  - name: "Technical Course Development"
+    level: "Advanced"
+    details: "Developing technical training materials and hands-on learning activities that help engineers understand complex software systems."
+
+  - name: "Training Course Development"
+    level: "Advanced"
+    details: "Designing structured onboarding courses, self-paced learning modules, and educational resources for employees."
+
+  - name: "Markdown"
+    level: "Beginner"
+    details: "Learning to use Markdown for structured documentation and web content, including the development of this portfolio."
+
+  - name: "Proposal Writing"
+    level: "Intermediate"
+    details: "Developing proposals to communicate technical ideas, identify opportunities for improvement, and recommend practical solutions."
+
+
+# ==========================================
+# Soft Skills
+# ==========================================
+
+soft:
+  - name: "Leadership and Team Leadership"
+    level: "Advanced"
+    details: "Managing and mentoring engineers, supporting their professional development, and building a collaborative environment based on trust."
+
+  - name: "Customer Service"
+    level: "Advanced"
+    details: "Supporting healthcare IT customers, understanding their needs, and ensuring technical issues are handled professionally."
+
+  - name: "Project Coordination"
+    level: "Intermediate"
+    details: "Coordinating initiatives across teams, supporting organizational changes, and introducing new tools and processes."
+
+  - name: "Hiring and Interviewing"
+    level: "Advanced"
+    details: "Evaluating candidates, conducting interviews, and supporting recruitment and onboarding of new engineers."
+
+  - name: "Staff Training and Employee Training"
+    level: "Advanced"
+    details: "Coaching employees, facilitating hands-on training, and adapting learning activities to different experience levels."
+
+  - name: "Employment Training"
+    level: "Advanced"
+    details: "Helping new employees transition into their roles and develop the knowledge needed to work independently."
+
+  - name: "Training Management"
+    level: "Advanced"
+    details: "Organizing training activities, monitoring employee progress, and identifying opportunities to improve learning outcomes."
+
+  - name: "Training Program Development"
+    level: "Advanced"
+    details: "Building and improving structured training programs that support onboarding, technical development, and professional growth."

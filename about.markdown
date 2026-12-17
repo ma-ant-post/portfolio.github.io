@@ -24,32 +24,9 @@ Throughout my career in healthcare IT, I have developed a combination of technic
 
 ### Technical Skills
 
-- **Technical Support:** Troubleshooting software issues, supporting healthcare IT systems, and helping engineers and customers resolve technical problems.
-
-- **Technical Documentation:** Creating technical guides, troubleshooting procedures, and operational runbooks to support engineers and improve knowledge sharing.
-
-- **Technical Course Development:** Developing technical training materials and hands-on learning activities to help engineers understand complex software systems and processes.
-
-- **Training Course Development:** Designing structured onboarding courses, self-paced learning modules, and educational resources for employees.
-
-- **Markdown:** Using Markdown to create and format structured documentation and web content, including this portfolio.
-
-- **Proposal Writing:** Developing proposals that communicate technical ideas, identify opportunities for improvement, and recommend practical solutions.
+{% include technicalskills.md %}
 
 ### Soft Skills
 
-- **Leadership and Team Leadership:** Managing and mentoring engineers, supporting their professional development, and creating a collaborative team environment built on trust.
+{% include softskills.md %}
 
-- **Customer Service:** Working with customers in healthcare IT, understanding their needs, and helping ensure that technical issues are handled professionally and efficiently.
-
-- **Project Coordination:** Coordinating initiatives across teams, supporting organizational changes, and helping introduce new tools, processes, and training resources.
-
-- **Hiring and Interviewing:** Evaluating candidates, conducting technical and behavioral interviews, and supporting recruitment and onboarding of new engineers.
-
-- **Staff Training and Employee Training:** Coaching employees, facilitating hands-on training, and adapting learning activities to different experience levels.
-
-- **Employment Training:** Supporting new employees as they transition into their roles and develop the knowledge and confidence needed to work independently.
-
-- **Training Management:** Organizing and overseeing training activities, monitoring employee progress, and identifying opportunities to improve learning outcomes.
-
-- **Training Program Development:** Building and improving structured training programs that support onboarding, technical development, and long-term professional growth.
