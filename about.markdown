@@ -12,6 +12,7 @@ permalink: /about/
 <img src="{{ '/assets/images/Profile.jpg' | relative_url }}"
      alt="Profile picture of Filip Antonson"
      class="about-profile-photo">
+
 My name is Filip, although you might also see Mats listed in some of my academic work. I am originally from Sweden and moved to the United States to continue my career in healthcare IT. My journey in the industry began shortly after high school, when I joined a medical IT company as an intern. What started as an opportunity to learn and explore the industry eventually grew into a career that has taken me across the Atlantic and into a leadership role.
 
 Today, I manage a team of entry-level engineers, supporting their professional development and helping them build the technical knowledge and confidence needed to succeed. Over the years, I have discovered that one of the most rewarding parts of my work is helping others learn. I enjoy taking complex technical concepts and making them easier to understand, whether through hands-on training, mentoring, or developing educational resources.
