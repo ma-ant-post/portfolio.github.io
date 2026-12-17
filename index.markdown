@@ -20,19 +20,15 @@ classes: wide
      ========================================== -->
 
 <nav class="portfolio-links" aria-label="Explore my portfolio">
-
   {% for item in site.data.home_links.links %}
 
   <a class="portfolio-links__item"
      href="{{ item.url | relative_url }}">
 
-    <img
-      class="portfolio-links__image"
-      src="{{ item.image | relative_url }}"
-      alt=""
-      width="1536"
-      height="1024"
-      loading="lazy">
+    <img class="portfolio-links__image"
+         src="{{ item.image | relative_url }}"
+         alt=""
+         loading="lazy">
 
     <span class="portfolio-links__title">
       {{ item.title }}
@@ -41,7 +37,6 @@ classes: wide
   </a>
 
   {% endfor %}
-
 </nav>
 
 
@@ -69,6 +64,7 @@ classes: wide
       <i class="fab fa-github" aria-hidden="true"></i>
       GitHub
     </a>
+
 
     {% if site.email and site.email != "" %}
     {% unless site.email contains "example.com" %}

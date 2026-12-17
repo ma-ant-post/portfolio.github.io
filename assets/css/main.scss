@@ -54,17 +54,25 @@
 
 
 // ==========================================
-// Homepage - Image Navigation
+// Homepage - Navigation Cards
 // ==========================================
 
-.portfolio-links {
+// Three cards horizontally
+
+.page__content nav.portfolio-links {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
-  margin: 2rem 0 3rem;
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+  margin: 1.5rem auto 3rem;
+  padding: 0;
 }
 
-.portfolio-links__item {
+
+// Each card is one clickable link
+
+.page__content a.portfolio-links__item {
   display: flex;
   flex-direction: column;
   align-items: stretch;
@@ -73,66 +81,72 @@
   min-width: 0;
   overflow: hidden;
 
+  padding: 0;
+  margin: 0;
+
   background: #ffffff;
   border: 1px solid #dce6eb;
   border-radius: 12px;
 
-  text-align: center;
   text-decoration: none;
+  text-align: center;
+
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
 
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;
 }
 
-.page__content .portfolio-links__item,
-.page__content .portfolio-links__item:hover {
-  text-decoration: none;
-}
 
+// Image area
 
-// Homepage - Banner Images
-
-.portfolio-links__image {
+.page__content .portfolio-links__image {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+  height: 145px;
+  max-width: 100%;
+
+  object-fit: contain;
+  object-position: center;
 
   margin: 0;
+  padding: 0;
+  border: none;
   border-radius: 0;
+
   background: #042854;
 }
 
 
-// Homepage - Banner Titles
+// Title beneath the image
 
 .portfolio-links__title {
   display: block;
-  width: 100%;
-  padding: 1rem 0.5rem;
+  padding: 13px 8px;
 
-  background: #ffffff;
-  color: #294154;
-
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 700;
+  line-height: 1.4;
+
+  color: #294154;
+  background: #ffffff;
 }
 
 
-// Homepage - Hover Effects
+// Hover effects
 
-.portfolio-links__item:hover {
+.page__content a.portfolio-links__item:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
 }
 
 .portfolio-links__item:hover .portfolio-links__title {
   color: #17627b;
 }
 
-.portfolio-links__item:focus-visible {
+.page__content a.portfolio-links__item:focus-visible {
   outline: 3px solid #327a91;
   outline-offset: 3px;
 }
@@ -165,9 +179,6 @@
   line-height: 1.8;
 }
 
-
-// Contact Buttons
-
 .portfolio-contact__actions {
   display: flex;
   justify-content: center;
@@ -175,7 +186,7 @@
   gap: 0.8rem;
 }
 
-.portfolio-contact__button {
+.page__content a.portfolio-contact__button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -191,28 +202,23 @@
   transition: background 0.2s ease;
 }
 
-.page__content .portfolio-contact__button,
-.page__content .portfolio-contact__button:hover {
-  text-decoration: none;
-}
-
-.portfolio-contact__button--primary {
+.page__content a.portfolio-contact__button--primary {
   background: #235c73;
   color: #ffffff;
 }
 
-.portfolio-contact__button--primary:hover {
+.page__content a.portfolio-contact__button--primary:hover {
   background: #16465a;
   color: #ffffff;
 }
 
-.portfolio-contact__button--secondary {
+.page__content a.portfolio-contact__button--secondary {
   background: #ffffff;
   color: #235c73;
   border: 1px solid #aac4ce;
 }
 
-.portfolio-contact__button--secondary:hover {
+.page__content a.portfolio-contact__button--secondary:hover {
   background: #e4f0f4;
   color: #16465a;
 }
@@ -223,21 +229,27 @@
 // ==========================================
 
 @media (max-width: 700px) {
-  .portfolio-links {
+
+  .page__content nav.portfolio-links {
     grid-template-columns: 1fr;
-    gap: 1rem;
+    max-width: 380px;
   }
 
-  .portfolio-intro-text {
-    font-size: 1.05rem;
+  .page__content .portfolio-links__image {
+    height: 155px;
   }
 
   .portfolio-contact {
     padding: 2rem 1rem;
   }
+
+  .portfolio-intro-text {
+    font-size: 1.05rem;
+  }
 }
 
 @media (max-width: 480px) {
+
   .about-profile-photo {
     width: 130px;
     height: 130px;
@@ -246,8 +258,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .portfolio-links__item,
-  .portfolio-contact__button {
+  .page__content a.portfolio-links__item,
+  .page__content a.portfolio-contact__button {
     transition: none;
   }
 }
