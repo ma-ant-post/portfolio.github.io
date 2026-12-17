@@ -4,3 +4,4 @@
 
 layout: home
 ---
+[Learn More About Me]({{ '/about/' | relative_url }})
